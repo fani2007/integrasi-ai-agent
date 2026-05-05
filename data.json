@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1777991603551,
+    "date": "5/5/2026, 21.33.23",
+    "description": "beli bensin 50000",
+    "category": "transport",
+    "amount": 50000,
+    "advice": "Pengeluaran transportasi ini masih tergolong wajar untuk kebutuhan harian Anda."
+  },
+  {
+    "id": 1777991787267,
+    "date": "5/5/2026, 21.36.27",
+    "description": "makan siang 30000",
+    "category": "makanan",
+    "amount": 30000,
+    "advice": "Pengeluaran makan siang ini masih dalam batas wajar untuk anggaran harian."
+  }
+]
